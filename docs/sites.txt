@@ -8,6 +8,8 @@ SelinuxJ Immich, https://www.zima.ccwu.cc:50025, immich相册
 SelinuxJ OSS, https://www.zima.ccwu.cc:50026, Cloudreve网盘
 SelinuxJ TV, http://www.zima.ccwu.cc:50030, 影视资源
 SelinuxJ DPanel, http://www.zima.ccwu.cc:50027, Docker管理
+SelinuxJ JSecRisk, https://www.soer.ccwu.cc/JSecRisk, 高风险判定
+SelinuxJ JSecCmd, https://www.soer.ccwu.cc/JSecCmd, 等保测评命令
 SelinuxJ JSecTopo, https://www.soer.ccwu.cc/JSecTopo, 拓扑图绘制
 Openwrt Router, http://www.zima.ccwu.cc:50028, 路由管理端
 Openwrt FrpWeb, http://www.zima.ccwu.cc:50029, FRPC管理端
